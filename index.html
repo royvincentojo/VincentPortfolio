@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roy Vincent C. Ojo — Portfolio</title>
+  <meta name="description" content="Portfolio of Roy Vincent C. Ojo, BSIT student at New Era University — Java, HTML/CSS, SQL, Oracle Cloud certified." />
+  <link rel="icon" href="profile.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">RV<span>.</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text reveal">
+        <p class="tag mono">&lt;hello world /&gt;</p>
+        <h1>Hi, I'm <span class="grad">Roy Vincent C. Ojo</span></h1>
+        <p class="role mono"><span id="typed"></span><span class="caret">|</span></p>
+        <p class="lead">
+          BSIT student at New Era University with a flair for coding and database management.
+          I thrive on tackling complex problems and crafting clean, elegant solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/royvincentojo" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          </a>
+          <a href="https://ph.linkedin.com/in/roy-vincent-c-ojo-942888397" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+          </a>
+          <a href="mailto:Vinccyrus07@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v.5l10 6.3 10-6.3V6H2Zm20 2.9-9.5 6a1 1 0 0 1-1 0L2 8.9V18h20V8.9Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-ring">
+          <img src="profile.png" alt="Roy Vincent C. Ojo" />
+        </div>
+        <div class="float-card fc-1"><span>☁️</span> Oracle Certified</div>
+        <div class="float-card fc-2"><span>🛠️</span> NC II — CSS</div>
+        <div class="float-card fc-3"><span>🎓</span> BSIT @ NEU</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title reveal"><span class="mono">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Roy Vincent C. Ojo</strong>, an aspiring IT professional from
+            <strong>Sablayan, Occidental Mindoro</strong>, currently taking up
+            <strong>Bachelor of Science in Information Technology</strong> at New Era University.
+          </p>
+          <p>
+            My journey in tech started when I entered the BSIT program, and since then I've been building
+            my foundation in <strong>Java</strong>, <strong>web development</strong>, and <strong>relational &amp; NoSQL databases</strong>.
+            I've also earned several <strong>Oracle Cloud</strong> certifications and hold a <strong>TESDA NC II in Computer System Servicing</strong>.
+          </p>
+          <p class="fun">
+            <span>✨ Fun fact:</span> I enjoy exploring new technologies and continuously improving my development and database management skills.
+          </p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><span class="num" data-count="6">0</span><span class="lbl">Certifications</span></div>
+          <div class="stat"><span class="num" data-count="5">0</span><span class="lbl">GitHub Repos</span></div>
+          <div class="stat"><span class="num" data-count="3">0</span><span class="lbl">Core Tech Skills</span></div>
+          <div class="stat"><span class="num" data-count="2025">0</span><span class="lbl">Started BSIT</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2 class="section-title reveal"><span class="mono">02.</span> Education</h2>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-date mono">2025 — Present</span>
+            <h3>New Era University</h3>
+            <p>Bachelor of Science in Information Technology (BSIT)</p>
+            <span class="badge live">Currently Enrolled</span>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-date mono">2022 — 2024</span>
+            <h3>Sablayan National High School</h3>
+            <p>Senior High School Graduate</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-date mono">2018 — 2022</span>
+            <h3>Sablayan National High School</h3>
+            <p>Junior High School Graduate</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <span class="tl-date mono">2012 — 2018</span>
+            <h3>Buenavista Elementary School</h3>
+            <p>Elementary Graduate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title reveal"><span class="mono">03.</span> Skills</h2>
+
+      <h3 class="sub reveal">Technical Skillset</h3>
+      <div class="tech-grid">
+        <div class="tech-card reveal">
+          <div class="tech-icon">☕</div>
+          <h4>Java</h4>
+          <p>Basic to intermediate — able to build simple applications and system features.</p>
+          <div class="bar"><span style="--w:70%"></span></div>
+        </div>
+        <div class="tech-card reveal">
+          <div class="tech-icon">🎨</div>
+          <h4>HTML / CSS</h4>
+          <p>Creates structured, clean, and responsive web pages.</p>
+          <div class="bar"><span style="--w:80%"></span></div>
+        </div>
+        <div class="tech-card reveal">
+          <div class="tech-icon">🗄️</div>
+          <h4>SQL</h4>
+          <p>Knowledgeable in writing queries and managing relational databases.</p>
+          <div class="bar"><span style="--w:75%"></span></div>
+        </div>
+      </div>
+
+      <h3 class="sub reveal">Attributes &amp; Soft Skills</h3>
+      <div class="attr-grid">
+        <div class="attr reveal"><span>⚡</span><div><h4>Fast Learner</h4><p>Quickly adapts to new tools and project requirements.</p></div></div>
+        <div class="attr reveal"><span>🔍</span><div><h4>Detail-Oriented</h4><p>Produces clean code and organized outputs.</p></div></div>
+        <div class="attr reveal"><span>🧩</span><div><h4>Problem Solver</h4><p>Analyzes logic issues and provides effective solutions.</p></div></div>
+        <div class="attr reveal"><span>🤝</span><div><h4>Team Player</h4><p>Collaborates well in group projects.</p></div></div>
+        <div class="attr reveal"><span>💪</span><div><h4>Hard Working</h4><p>Puts in consistent effort to get things done right.</p></div></div>
+        <div class="attr reveal"><span>🔄</span><div><h4>Adaptability</h4><p>Adjusts well to changing environments and challenges.</p></div></div>
+        <div class="attr reveal"><span>🧘</span><div><h4>Stress Management</h4><p>Stays calm and focused under pressure.</p></div></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+      <h2 class="section-title reveal"><span class="mono">04.</span> Certifications</h2>
+      <div class="cert-grid">
+        <a class="cert reveal" href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=3927CBF9C812D77D82F5E8C32EA2A3D6F36B428A444F15DFBC1BD3B9F11BC15C" target="_blank" rel="noopener">
+          <div class="cert-top"><span class="cert-emoji">☁️</span><span class="issuer oracle">Oracle</span></div>
+          <h4>Oracle Cloud Infrastructure</h4>
+          <span class="verify">Verify credential →</span>
+        </a>
+        <a class="cert reveal" href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=12523866957567A422EC5AD8B15623E44C4FC521C37178DA270A6902A65ECE03" target="_blank" rel="noopener">
+          <div class="cert-top"><span class="cert-emoji">📊</span><span class="issuer oracle">Oracle</span></div>
+          <h4>Oracle Data Platform Foundations Associate</h4>
+          <span class="verify">Verify credential →</span>
+        </a>
+        <a class="cert reveal" href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=FCB6EC7AC0F6C74028141B799580F41E83B95F74CFFFC1F80828CEC80C19EEE8" target="_blank" rel="noopener">
+          <div class="cert-top"><span class="cert-emoji">🤖</span><span class="issuer oracle">Oracle</span></div>
+          <h4>OCI AI Foundations Associate</h4>
+          <span class="verify">Verify credential →</span>
+        </a>
+        <a class="cert reveal" href="https://courses.cognitiveclass.ai/certificates/810d1bab3911440dac7141a31ea139ed" target="_blank" rel="noopener">
+          <div class="cert-top"><span class="cert-emoji">🧠</span><span class="issuer ibm">Cognitive Class</span></div>
+          <h4>SQL and Relational Databases 101</h4>
+          <span class="verify">Verify credential →</span>
+        </a>
+        <a class="cert reveal" href="https://courses.cognitiveclass.ai/certificates/7392c17fbe0646cb8f807af88bba3f09" target="_blank" rel="noopener">
+          <div class="cert-top"><span class="cert-emoji">🍃</span><span class="issuer ibm">Cognitive Class</span></div>
+          <h4>NoSQL and DBaaS 101</h4>
+          <span class="verify">Verify credential →</span>
+        </a>
+        <div class="cert reveal">
+          <div class="cert-top"><span class="cert-emoji">🛠️</span><span class="issuer tesda">TESDA</span></div>
+          <h4>NC II — Computer System Servicing (CSS)</h4>
+          <span class="verify muted mono">Cert. No. 2417510200****</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title reveal"><span class="mono">05.</span> Projects &amp; GitHub</h2>
+      <div class="proj-grid">
+        <article class="proj featured reveal">
+          <div class="proj-head">
+            <span class="folder">📁</span>
+            <div class="proj-links">
+              <a href="https://github.com/royvincentojo/HRMS-Group-5" target="_blank" rel="noopener" aria-label="GitHub repo">GitHub</a>
+              <a href="https://hrms-group-5.vercel.app" target="_blank" rel="noopener" aria-label="Live demo">Live ↗</a>
+            </div>
+          </div>
+          <span class="badge">Team Project · Group 5</span>
+          <h3>Hope, Inc. — Human Resource Management System</h3>
+          <p>
+            A web-based HR system built collaboratively with a 3-tier Git branching workflow
+            (<code>main</code> / <code>dev</code> / <code>feature/*</code>) and peer-reviewed pull requests.
+          </p>
+          <ul class="stack mono">
+            <li>React 18</li><li>Vite</li><li>Tailwind CSS</li><li>Supabase</li><li>PostgreSQL</li><li>Vitest</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal">
+          <div class="proj-head">
+            <span class="folder">📁</span>
+            <div class="proj-links"><a href="https://github.com/royvincentojo/royvincentojo" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+          <h3>GitHub Profile README</h3>
+          <p>My personal GitHub profile page — about me, education, certifications, skills and contact info.</p>
+          <ul class="stack mono"><li>Markdown</li></ul>
+        </article>
+
+        <article class="proj reveal">
+          <div class="proj-head">
+            <span class="folder">📁</span>
+            <div class="proj-links"><a href="https://github.com/royvincentojo/Vincent-ojo" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+          <h3>Vincent-ojo</h3>
+          <p>Personal repository for coursework and practice exercises.</p>
+          <ul class="stack mono"><li>Coursework</li></ul>
+        </article>
+
+        <article class="proj reveal">
+          <div class="proj-head">
+            <span class="folder">📁</span>
+            <div class="proj-links"><a href="https://github.com/royvincentojo?tab=repositories" target="_blank" rel="noopener">All repos</a></div>
+          </div>
+          <h3>More on GitHub</h3>
+          <p>Check out my other repositories and contributions on my GitHub profile.</p>
+          <ul class="stack mono"><li>@royvincentojo</li></ul>
+        </article>
+      </div>
+
+      <div class="gh-stats reveal">
+        <img loading="lazy" src="https://github-readme-stats.vercel.app/api?username=royvincentojo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub stats" onerror="this.style.display='none'" />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title reveal center"><span class="mono">06.</span> Get In Touch</h2>
+      <p class="contact-lead reveal">I'm open to internships, collaborations, and learning opportunities. Feel free to reach out!</p>
+      <div class="contact-grid">
+        <a class="contact-card reveal" href="mailto:Vinccyrus07@gmail.com">
+          <span class="ci">📧</span><h4>Email</h4><p>Vinccyrus07@gmail.com</p>
+        </a>
+        <a class="contact-card reveal" href="mailto:vincentojoc@gmail.com">
+          <span class="ci">✉️</span><h4>Alt. Email</h4><p>vincentojoc@gmail.com</p>
+        </a>
+        <a class="contact-card reveal" href="mailto:royvincent.ojo@neu.edu.ph">
+          <span class="ci">🎓</span><h4>School Email</h4><p>royvincent.ojo@neu.edu.ph</p>
+        </a>
+        <a class="contact-card reveal" href="tel:+639456114887">
+          <span class="ci">📱</span><h4>Phone</h4><p>0945 611 4887</p>
+        </a>
+        <a class="contact-card reveal" href="https://ph.linkedin.com/in/roy-vincent-c-ojo-942888397" target="_blank" rel="noopener">
+          <span class="ci">💼</span><h4>LinkedIn</h4><p>Roy Vincent Ojo</p>
+        </a>
+        <div class="contact-card reveal">
+          <span class="ci">📍</span><h4>Location</h4><p>Sablayan, Occidental Mindoro, PH</p>
+        </div>
+      </div>
+      <a href="mailto:Vinccyrus07@gmail.com" class="btn btn-primary big reveal">Say Hello 👋</a>
+    </section>
+  </main>
+
+  <footer>
+    <p class="decl">“I hereby certify that the information above is true and correct to the best of my knowledge and belief.”</p>
+    <p>Designed &amp; built for <strong>Roy Vincent C. Ojo</strong> · © <span id="year"></span></p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
